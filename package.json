@@ -1,0 +1,14 @@
+{
+  "name": "fieldtheory-ui",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "^5.0.3",
+    "svelte": "^5.54.0",
+    "vite": "^6.3.1"
+  }
+}
